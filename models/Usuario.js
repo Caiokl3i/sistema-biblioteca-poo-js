@@ -1,8 +1,17 @@
+import Biblioteca from "./Biblioteca"
+
 export default class Usuario {
-    #matriculaContador = 1
+    static matriculaContador = 0
+
     constructor(nome){
-        this.matricula = this.#matriculaContador
+        this.matricula = Usuario.gerarMatricula()
         this.nome = nome
         this.emprestimos = []
+
+        Biblioteca.adicionarUsuario(this)
     }
+
+    static gerarMatricula() {
+            return this.matriculaContador += 1
+        }
 }
