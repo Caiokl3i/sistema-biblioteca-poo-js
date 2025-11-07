@@ -1,6 +1,5 @@
 import Livro from './Livro.js'
 import Usuario from './Usuario.js'
-import Emprestimo from './Emprestimo.js'
-import Devolucao from './Devolucao.js'
+import Biblioteca from './Biblioteca.js'
 
-export { Livro, Usuario, Devolucao, Emprestimo }
+export { Livro, Usuario, Biblioteca }

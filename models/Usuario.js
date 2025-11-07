@@ -1,4 +1,4 @@
-import Biblioteca from "./Biblioteca"
+import { Biblioteca } from "./index.js"
 
 export default class Usuario {
     static matriculaContador = 0
@@ -6,7 +6,7 @@ export default class Usuario {
     constructor(nome){
         this.matricula = Usuario.gerarMatricula()
         this.nome = nome
-        this.emprestimos = []
+        this.emprestimosAtivos = []
 
         Biblioteca.adicionarUsuario(this)
     }
